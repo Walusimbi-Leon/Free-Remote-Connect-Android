@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Open-source remote desktop &amp; mobile screen-sharing client for Android</strong><br/>
-  Developed &amp; maintained by <strong>SGSS</strong> · Package ID: <code>org.sgss.freeremoteconnect</code>
+  Developed &amp; maintained by <strong>SGSS</strong>
 </p>
 
 ---
@@ -41,7 +41,6 @@ It works out of the box with zero subscriptions, supports self-hosted relay/ID s
 | Property | Value |
 |---|---|
 | App Name | **Free Remote Connect** |
-| Android Package ID | `org.sgss.freeremoteconnect` |
 | Minimum Android Version | Android 5.1 Lollipop (API 22) |
 | Target / Compile SDK | Android 16 (API 36) |
 | Architecture | `arm64-v8a` |
@@ -49,7 +48,7 @@ It works out of the box with zero subscriptions, supports self-hosted relay/ID s
 
 ## Downloading & Installing
 
-Download the latest signed APK directly from the **[Releases](https://github.com/English-Hub1/Free-Remote-Connect-Android/releases)** page.
+Download the latest signed APK directly from the **[Releases](https://github.com/Walusimbi-Leon/Free-Remote-Connect-Android/releases)** page.
 
 Every release APK is built automatically via GitHub Actions and signed with the permanent **Free Remote Connect** release keystore (valid until May 2054) so updates install cleanly over previous versions.
 
